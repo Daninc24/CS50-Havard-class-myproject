@@ -1,0 +1,51 @@
+
+.content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.content h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.content h2 {
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.content ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.content ul li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.content ul li strong {
+    font-weight: 600;
+}
+.content .curriculum-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.content .curriculum-table th,
+.content .curriculum-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+.content .curriculum-table th {
+    background-color: #ff6b6b;
+    color: white;
+    font-weight: 600;
+}
